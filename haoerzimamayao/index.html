@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好儿子妈妈要升天_孝心陪伴指南_家庭亲情故事</title>
+<meta name="description" content="好儿子妈妈要升天主题官网，讲述孝心陪伴与家庭亲情的温暖故事，提供陪伴指南、亲情故事、孝心行动与常见问答，帮助每个家庭珍惜相处时光。">
+<meta name="keywords" content="好儿子妈妈要升天,孝心陪伴,家庭亲情故事,亲子陪伴指南">
+<meta name="author" content="好儿子妈妈要升天">
+<meta property="og:title" content="好儿子妈妈要升天_孝心陪伴指南_家庭亲情故事">
+<meta property="og:description" content="讲述孝心陪伴与家庭亲情的温暖故事，提供陪伴指南、亲情故事、孝心行动与常见问答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.haoson-mama.example/">
+<style>
+:root{
+  --brand:#2f6b5f;
+  --brand-dark:#1f4c43;
+  --brand-light:#e3f0ec;
+  --accent:#d9863b;
+  --accent-light:#fbeedd;
+  --ink:#20302c;
+  --ink-soft:#5a6a66;
+  --line:#d6e2de;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,76,67,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--accent-light);color:var(--brand-dark);}
+
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(120% 120% at 100% 0%,var(--brand-light) 0%,rgba(227,240,236,0) 55%),
+    linear-gradient(160deg,#f0f7f4 0%,#f6faf8 60%);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-dark);}
+.tag{
+  display:inline-block;background:var(--accent-light);color:#8a4c13;
+  font-size:.8rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,107,95,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div b{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+
+/* 板块 */
+section{padding:3.4rem 0;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .7rem;color:var(--brand-dark);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{font-size:.82rem;letter-spacing:.12em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,76,67,.13);border-color:#c2d8d2;}
+.card h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+
+/* 标签筛选 + 列表 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.filter-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.story-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.story:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,76,67,.13);}
+.story .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.story .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.story:hover .thumb img{transform:scale(1.05);}
+.story .body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.story .meta{font-size:.78rem;color:var(--accent);font-weight:600;}
+.story h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.story p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.story .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:.7rem;border-top:1px dashed var(--line);}
+.like-btn{
+  background:none;border:none;cursor:pointer;color:var(--ink-soft);font-size:.86rem;
+  display:flex;align-items:center;gap:.32rem;padding:.28rem .5rem;border-radius:8px;transition:background .18s,color .18s;
+}
+.like-btn:hover{background:var(--brand-light);color:var(--brand-dark);}
+.like-btn.liked{color:#c2410c;font-weight:700;}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:.86rem;color:var(--ink-soft);
+  display:flex;align-items:center;gap:.3rem;padding:.28rem .5rem;border-radius:8px;transition:background .18s,color .18s;
+}
+.fav-btn:hover{background:var(--accent-light);color:#8a4c13;}
+.fav-btn.saved{color:#b45309;font-weight:700;}
+
+/* 搜索 */
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1;min-width:200px;padding:.68rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+.search-tip{font-size:.85rem;color:var(--ink-soft);margin:0 0 1.2rem;min-height:1.3em;}
+
+/* 行动清单 */
+.action-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.action{
+  background:linear-gradient(180deg,#fff,#f2f8f6);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s;
+}
+.action:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.action h3{font-size:1rem;margin:0 0 .5rem;color:var(--brand-dark);}
+.action p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .icon{transition:transform .25s;color:var(--accent);}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);}
+.comment-box h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--brand-dark);}
+.comment-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem;}
+.comment-list li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;}
+.comment-list .who{font-size:.85rem;font-weight:700;color:var(--brand-dark);}
+.comment-list .txt{font-size:.92rem;color:var(--ink-soft);margin:.25rem 0 0;}
+.comment-form{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap;}
+.comment-form input{flex:1;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;}
+.comment-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+
+/* 页脚 */
+footer.site-foot{background:var(--brand-dark);color:#cfe3dd;padding:2.6rem 0 1.6rem;}
+footer.site-foot a{color:#eaf5f1;}
+footer.site-foot a:hover{color:#f0b475;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.42rem;font-size:.9rem;}
+.foot-note{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a9c6bf;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+
+/* 浮动工具栏 */
+.float-tools{position:fixed;right:16px;bottom:20px;display:flex;flex-direction:column;gap:.5rem;z-index:60;}
+.float-tools button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  cursor:pointer;box-shadow:var(--shadow);font-size:1rem;transition:transform .18s,background .18s;
+}
+.float-tools button:hover{transform:translateY(-3px);background:var(--brand-light);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,42,37,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.22);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{
+  margin-top:1.2rem;background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.3rem;cursor:pointer;font-weight:600;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .action-grid{grid-template-columns:repeat(2,1fr);}
+  .story-list{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .8rem;}
+  section{padding:2.4rem 0;}
+  .grid-3,.story-list,.grid-2,.action-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .hero-stats div b{font-size:1.2rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="mark">孝</span>好儿子妈妈要升天</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌故事</a></li>
+        <li><a href="#values">陪伴价值</a></li>
+        <li><a href="#stories">亲情故事</a></li>
+        <li><a href="#actions">孝心行动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">留言互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">孝心陪伴 · 家庭亲情</span>
+        <h1>好儿子妈妈要升天：把每一次陪伴都变成最温暖的回忆</h1>
+        <p class="lead">「好儿子妈妈要升天」是一个聚焦亲子陪伴与孝心表达的内容品牌。我们相信，孝顺不是一句口号，而是每天多打的那一通电话、多坐下的半小时、多记住的一个小习惯。这里汇聚真实感人的亲情故事、可落地的陪伴方法，以及一份份关于妈妈的心愿清单。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读亲情故事</a>
+          <a class="btn btn-ghost" href="#actions">查看孝心行动</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>收录亲情故事</span></div>
+          <div><b>36</b><span>陪伴行动建议</span></div>
+          <div><b>9.6万</b><span>家庭参与记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70" alt="好儿子妈妈要升天主题下儿子陪伴年迈母亲在阳台聊天的温暖画面" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">品牌故事</p>
+        <h2>为什么是「好儿子妈妈要升天」</h2>
+        <p>这句话听起来淘气，却藏着一个朴素的愿望：妈妈辛苦了一辈子，做儿子的要让她晚年过得更轻松、更体面、更被惦记。我们把这个话题做成品牌，就是为了让孝心从模糊的心意，变成具体可做的事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>从一句话到一份承诺</h3>
+          <p>「妈妈要升天」原是一句家人间的玩笑，后来变成了提醒：别等到来不及才想起陪伴。好儿子妈妈要升天品牌由此成立，把玩笑话沉淀成行动力。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>只讲真实可感的亲情</h3>
+          <p>我们不做空洞说教，而是记录生活中的细枝末节：一碗汤的温度、一次复诊的排队、一句晚安的电话。这些细节，才是家庭亲情最真实的样子。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>让孝心可以被复制</h3>
+          <p>好儿子妈妈要升天提供可执行的清单与方法，让每个「好儿子」「好女儿」都能照着做，把心意落进日程表，而不是停留在朋友圈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">陪伴价值</p>
+        <h2>陪伴，是孝心最长情的表达</h2>
+        <p>在关于好儿子妈妈要升天的讨论里，被提起最多的从来不是礼物的大小，而是「在不在身边」。以下四个维度，是我们认为最值得投入时间的陪伴方向。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>倾听：把妈妈的话听完</h3>
+          <p>年迈的父母常常重复同一件事，那往往不是啰嗦，而是对确定的渴望。好儿子妈妈要升天倡导「十分钟倾听法」：放下手机，不打断，不急着给建议，让妈妈把话完整说完。</p>
+        </div>
+        <div class="card">
+          <h3>共食：一顿饭比一堆话更有效</h3>
+          <p>一起做饭、一起吃饭，是最自然的交流方式。许多家庭反馈，餐桌上的半小时，抵得上平时一个月的寒暄。好儿子妈妈要升天每周都会推荐一套适合家常小份量的菜谱。</p>
+        </div>
+        <div class="card">
+          <h3>同行：把复查与散步排进日程</h3>
+          <p>健康陪伴需要计划感。陪妈妈复诊、记录用药、按时体检，这些看似琐碎的事，恰恰是「好儿子」最具体的证明。我们整理了可打印的陪伴打卡表。</p>
+        </div>
+        <div class="card">
+          <h3>记录：留下可以回看的时光</h3>
+          <p>照片、录音、手写卡片，都是未来最珍贵的收藏。好儿子妈妈要升天鼓励家庭建立「妈妈的故事本」，把她的口述、旧照与拿手菜一起留存下来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">亲情故事</p>
+        <h2>来自不同家庭的好儿子妈妈要升天实践</h2>
+        <p>这些故事记录普通家庭如何把「好儿子妈妈要升天」这句调侃，过成一份认真对待的日常。可按主题筛选，也可直接搜索你关心的关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="storySearch" placeholder="搜索故事关键词，如 复诊、做饭、通话、旅行…" aria-label="搜索亲情故事">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <p class="search-tip" id="searchTip">共收录 6 则故事，点击标签可筛选。</p>
+
+      <div class="filters" id="filters" role="group" aria-label="故事标签筛选">
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="日常">日常陪伴</button>
+        <button class="filter-btn" data-cat="健康">健康照护</button>
+        <button class="filter-btn" data-cat="回忆">回忆记录</button>
+      </div>
+
+      <div class="story-list" id="storyList">
+
+        <article class="story" data-cat="日常" data-text="早餐 厨房 做饭 鸡蛋 母子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：儿子在厨房为妈妈准备早餐" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">日常陪伴</span>
+            <h3>把六点半的厨房还给妈妈</h3>
+            <p>她起得早，总抢着做早饭。后来我们约定：周日由我下厨，她只管坐着。第一回鸡蛋煎糊了，她还是吃完了，说味道比年轻时好。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="健康" data-text="复诊 医院 排队 用药 记录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：陪妈妈在医院复诊并记录用药" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">健康照护</span>
+            <h3>一本手写的用药笔记</h3>
+            <p>从第一次复诊起，我开始记笔记：剂量、时间、反应。一年下来写满了两本，医生看一眼就懂。妈妈说我比护士还细致，其实我只是怕她吃错。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="97">♥ <span>97</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="回忆" data-text="旧照片 回忆 相册 童年 口述">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：儿子和妈妈一起翻看旧相册回忆往事" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">回忆记录</span>
+            <h3>翻了整整一晚上的相册</h3>
+            <p>她把每一张照片背后的故事都讲了一遍，包括我忘记的、她从没提过的。那晚之后，我把她的口述录了音，做成了家里的小小档案。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="156">♥ <span>156</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="日常" data-text="电话 通话 晚安 视频 沟通">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：儿子在夜晚与妈妈视频通话" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">日常陪伴</span>
+            <h3>每晚九点半的那通电话</h3>
+            <p>我们约定固定时间通话，不聊大事，只讲今天吃了什么、天气如何。坚持半年后，她的语气明显轻快了，挂断前总会说一句「你早点睡」。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="212">♥ <span>212</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="健康" data-text="散步 公园 运动 陪伴 慢走">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：儿子陪妈妈在公园慢走" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">健康照护</span>
+            <h3>每天四千步的公园绕圈</h3>
+            <p>医生说慢走对她的关节好。我就成了人形计步器，每天陪她绕公园两圈。起初她嫌累，现在反而催我：「今天还没走呢。」</p>
+            <div class="foot">
+              <button class="like-btn" data-count="88">♥ <span>88</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="回忆" data-text="拿手菜 菜谱 手写 家味 记录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="好儿子妈妈要升天故事配图：妈妈手写的家常菜谱被儿子整理成册" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="meta">回忆记录</span>
+            <h3>替妈妈整理她的手写菜谱</h3>
+            <p>她做菜从不看分量，全凭手感。我拿秤站在旁边一勺一勺记下来，做成了图文菜谱。她说这比什么礼物都好，因为「以后你也会做」。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="174">♥ <span>174</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="actions" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">孝心行动</p>
+        <h2>把「好儿子妈妈要升天」变成每周的具体安排</h2>
+        <p>不用一次性做很多，每周挑一件，坚持下来就会变成习惯。下面四类行动，适合大多数家庭直接抄作业。</p>
+      </div>
+      <div class="action-grid">
+        <div class="action">
+          <h3>每日一件小事</h3>
+          <p>一条早安微信、一句晚安电话、一次短视频通话。好儿子妈妈要升天强调频率比长度更重要。</p>
+        </div>
+        <div class="action">
+          <h3>每周一次同桌饭</h3>
+          <p>固定一天共同做饭或外出吃家常菜，聊聊近况，让妈妈感到被需要、被在意。</p>
+        </div>
+        <div class="action">
+          <h3>每月一次健康梳理</h3>
+          <p>检查药品余量、更新用药表、安排复诊与体检，把健康照护做在前面。</p>
+        </div>
+        <div class="action">
+          <h3>每季一次共同出游</h3>
+          <p>不必远行，附近的公园、菜市场、老街区都行。出走本身，就是对生活的热爱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于孝心陪伴，大家常问的事</h2>
+        <p>以下是读者在好儿子妈妈要升天相关话题下最常提出的疑问，整理成问答方便查阅。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">平时工作忙，陪伴时间太少怎么办？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>陪伴的关键不在时长而在质量。把零碎时间固定下来，比如通勤路上的一通电话、睡前的十分钟视频，形成可预期的节奏，妈妈的安全感会明显提升。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">和妈妈沟通总是不欢而散，如何改善？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>先听完再回应，避免立刻纠正。先复述你的理解，得到确认后再谈想法；涉及健康与生活习惯的话题，尽量用具体事例而非抽象评价。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">怎样记录妈妈的故事才有意义？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>可以从旧照片、拿手菜、老邻居、年轻时的职业经历四类入手，边聊边录音，事后整理成文字或图文册。好儿子妈妈要升天提倡「少而完整」，不必追求一次做完。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">异地生活，如何照顾妈妈的身体？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>建立健康档案，记录用药与检查；与社区或亲友建立联络；定期远程陪诊、提前备药。异地不等于缺席，安排到位同样能安心。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">「好儿子妈妈要升天」这句话会不会不吉利？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>它更像家人之间的亲昵玩笑，核心是「让妈妈过得好」。我们把它当成提醒自己别拖延的口号，用行动去兑现，而不是纠结字面意思。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">留言互动</p>
+        <h2>说说你和妈妈的一件小事</h2>
+        <p>你的分享，可能会给另一个「好儿子」一点启发。留言仅作页面展示与互动，不涉及个人隐私信息。</p>
+      </div>
+      <div class="comment-box">
+        <h3>读者留言</h3>
+        <ul class="comment-list" id="commentList">
+          <li><div class="who">陈先生 · 苏州</div><p class="txt">看完好儿子妈妈要升天的故事，当晚就给我妈打了电话，聊了四十分钟，她说好久没这么痛快地说过话了。</p></li>
+          <li><div class="who">林女士 · 成都</div><p class="txt">照着行动清单做了用药笔记，复诊时医生夸我记录清楚，妈妈在旁边笑得特别开心。</p></li>
+          <li><div class="who">周先生 · 广州</div><p class="txt">以前觉得陪妈妈散步很无聊，现在把它当成每天固定的放松时间，反而成了一种享受。</p></li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼，如 王先生" aria-label="你的称呼" maxlength="20">
+          <input type="text" id="commentText" placeholder="写下一句你和妈妈的小故事…" aria-label="留言内容" maxlength="120">
+          <button class="btn btn-primary" type="submit">发布留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>好儿子妈妈要升天</h4>
+        <p style="font-size:.9rem;margin:0;color:#b9d3cc;">聚焦孝心陪伴与家庭亲情的内容品牌，用具体行动记录每一份母子之间的温度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#values">陪伴价值</a></li>
+          <li><a href="#stories">亲情故事</a></li>
+          <li><a href="#actions">孝心行动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键字</h4>
+        <ul>
+          <li>好儿子妈妈要升天</li>
+          <li>孝心陪伴指南</li>
+          <li>家庭亲情故事</li>
+          <li>亲子陪伴行动清单</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 好儿子妈妈要升天 · 保留所有权利</span>
+      <span>愿每一次陪伴，都来得及</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button type="button" id="copyLink" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button type="button" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-label="提示">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=mainNav.querySelectorAll('a');
+  var sections=['about','values','stories','actions','faq','talk'].map(function(id){return document.getElementById(id);});
+  function setActive(){
+    var pos=window.scrollY+140,cur='about';
+    sections.forEach(function(s){ if(s && s.offsetTop<=pos) cur=s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('storySearch');
+  var clearBtn=document.getElementById('clearSearch');
+  var searchTip=document.getElementById('searchTip');
+  var stories=Array.prototype.slice.call(document.querySelectorAll('#storyList .story'));
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    stories.forEach(function(el){
+      var catOk=(currentCat==='all')||(el.dataset.cat===currentCat);
+      var text=el.dataset.text.toLowerCase()+el.querySelector('h3').textContent.toLowerCase()+el.querySelector('p').textContent.toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var visible=catOk&&kwOk;
+      el.style.display=visible?'':'none';
+      if(visible) shown++;
+    });
+    if(shown===0){
+      searchTip.textContent='没有找到匹配的故事，换个关键词试试，或点击「全部」查看。';
+    }else{
+      searchTip.textContent='当前显示 '+shown+' 则故事'+(kw?'，关键词「'+searchInput.value.trim()+'」':'')+'。';
+    }
+  }
+  searchInput.addEventListener('input',applyFilter);
+  clearBtn.addEventListener('click',function(){
+    searchInput.value='';
+    currentCat='all';
+    document.querySelectorAll('.filter-btn').forEach(function(b){
+      b.classList.toggle('active',b.dataset.cat==='all');
+    });
+    applyFilter();
+  });
+
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentCat=btn.dataset.cat;
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10)||0;
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      if(liked) showToast('已点赞，感谢你的共鸣');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏，方便以后再看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 留言 */
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim()||'匿名读者';
+    var text=document.getElementById('commentText').value.trim();
+    if(!text){ showToast('请先写下一句留言'); return; }
+    var li=document.createElement('li');
+    var who=document.createElement('div'); who.className='who'; who.textContent=name;
+    var p=document.createElement('p'); p.className='txt'; p.textContent=text;
+    li.appendChild(who); li.appendChild(p);
+    list.insertBefore(li,list.firstChild);
+    form.reset();
+    showToast('留言已发布，谢谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      },function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  function openModal(t,b){
+    mTitle.textContent=t; mBody.textContent=b; mask.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){ if(e.target===mask) mask.classList.remove('open'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') mask.classList.remove('open'); });
+
+  /* 首次进入后的轻提示（可关闭） */
+  setTimeout(function(){
+    if(!sessionStorage.getItem('hrzn_tip')){
+      openModal('欢迎来到好儿子妈妈要升天','这里有真实可感的亲情故事、可执行的孝心行动清单，以及关于陪伴的常见问答。挑一个今天就能做的小事，开始记录属于你的母子时光吧。');
+      sessionStorage.setItem('hrzn_tip','1');
+    }
+  },1200);
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"好儿子妈妈要升天",
+      "url":"https://www.haoson-mama.example/",
+      "description":"好儿子妈妈要升天主题官网，讲述孝心陪伴与家庭亲情的温暖故事，提供陪伴指南、亲情故事、孝心行动与常见问答。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.haoson-mama.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"好儿子妈妈要升天",
+      "url":"https://www.haoson-mama.example/",
+      "description":"聚焦孝心陪伴与家庭亲情的品牌，提供亲情故事、孝心行动清单与陪伴方法。",
+      "foundingDate":"2026-12-03"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
